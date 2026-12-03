@@ -68,9 +68,9 @@ Format: `- [ ] tNNN Description @owner #tag ~estimate risk:level logged:date`
 
 ## Backlog
 
-- [ ] t4 Package a private strfry Nostr relay as a Cloudron app through Community Apps submission #feature #cloudron #interactive #auto-dispatch ~4.5h tier:standard ref:GH#1 logged:2026-09-27 -> [todo/tasks/t4-brief.md]
-- [ ] t5 Qualify strfry relay package on Cloudron and submit to Community Apps #ops #cloudron #interactive ~1h blocked-by:t4 ref:GH#2 logged:2026-09-27 -> [todo/tasks/t5-brief.md]
-- [ ] t7 fix: README badge block renders languages chart inline with badges #auto-dispatch #bug ref:GH#15 logged:2026-10-18 -> [todo/tasks/t7-brief.md]
+- [x] t4 Package a private strfry Nostr relay as a Cloudron app through Community Apps submission #feature #cloudron #interactive #auto-dispatch ~4.5h tier:standard ref:GH#1 pr:#8 logged:2026-09-27 -> [todo/tasks/t4-brief.md] completed:2026-12-03
+- [x] t5 Qualify strfry relay package on Cloudron and submit to Community Apps #ops #cloudron #interactive ~1h blocked-by:t4 ref:GH#2 logged:2026-09-27 -> [todo/tasks/t5-brief.md] verified:2026-10-17 completed:2026-12-03
+- [x] t7 fix: README badge block renders languages chart inline with badges #auto-dispatch #bug ref:GH#15 pr:#16 logged:2026-10-18 -> [todo/tasks/t7-brief.md] completed:2026-12-03
 
 <!--TOON:backlog[0]{id,desc,owner,tags,est,risk,logged,status}:
 -->
@@ -110,3 +110,5 @@ Format: `- [ ] tNNN Description @owner #tag ~estimate risk:level logged:date`
 <!--TOON:summary{total,ready,pending,in_progress,in_review,done,declined,total_est,total_actual}:
 0,0,0,0,0,0,0,,
 -->
+
+- [ ] t6 feat: restrict DM-kind reads (4, 1059) with NIP-42 once strfry releases restrictedReadKinds #auto-dispatch ref:GH#14
