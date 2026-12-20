@@ -1,3 +1,7 @@
+[0.1.5]
+* Security update: build and run on the same SHA-pinned Cloudron base image 6.0.2. strfry stays at 1.1.3.
+* Restore packagerUrl to the maintainer profile now that Cloudron Community Apps reads packageUrl.
+
 [0.1.4]
 * The Community Apps Package link now opens this repository. The listing builds that link from packagerUrl, so the 0.1.3 packageUrl change had no visible effect.
 * No change to the app; strfry stays at 1.1.3.

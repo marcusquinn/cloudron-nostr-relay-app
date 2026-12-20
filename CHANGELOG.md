@@ -7,6 +7,11 @@ See [CHANGELOG](CHANGELOG) for package release notes.
 - Use the pinned aidevops catalog publisher while retaining package checks and
   checksum-pinned nak runtime smoke coverage. No package version change.
 
+## 0.1.5
+
+- Update the builder and runtime base image to SHA-pinned `cloudron/base:6.0.2`. strfry stays at 1.1.3.
+- Restore `packagerUrl` to the maintainer profile (`https://github.com/marcusquinn`) now that `ca.cloudron.io` reads `packageUrl` (#39).
+
 ## 0.1.4
 
 - Set `packagerUrl` to this repository so the Community Apps Package link opens it.
