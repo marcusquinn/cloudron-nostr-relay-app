@@ -161,7 +161,9 @@ print_app() {
 }
 
 check_logs() {
-    if cloudron logs --app "${APP}" --lines 500 2>&1 | grep -Eq 'NOFILES|MDB_MAP_FULL|Traceback'; then
+    local logs=""
+    logs="$(cloudron logs --app "${APP}" --lines 500 2>&1)"
+    if grep -Eq 'NOFILES|MDB_MAP_FULL|Traceback' <<<"${logs}"; then
         fail "relay logs contain startup or plugin errors" || return 1
     fi
     return 0

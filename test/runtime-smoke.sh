@@ -165,7 +165,9 @@ main() {
         fail "allowlist did not survive restart" || return 1
     printf 'ok: event and allowlist persist across restart\n'
 
-    if docker logs "${CONTAINER}" 2>&1 | grep -Eq 'NOFILES|MDB_MAP_FULL|Traceback'; then
+    local logs=""
+    logs="$(docker logs "${CONTAINER}" 2>&1)"
+    if grep -Eq 'NOFILES|MDB_MAP_FULL|Traceback' <<<"${logs}"; then
         fail "relay logs contain startup or plugin errors" || return 1
     fi
     printf 'PASS: runtime smoke for %s\n' "${IMAGE}"
