@@ -4,7 +4,9 @@ FROM cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff29
 
 ARG STRFRY_VERSION=1.1.3
 ARG STRFRY_COMMIT=16c00df04e264f4d68db5e10a48127f015c7824b
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# The base image ships a packages.redis.io apt source whose signing key is not
+# installed (NO_PUBKEY 1DAFBC586C45B649); this build does not use Redis packages.
+RUN rm -f /etc/apt/sources.list.d/redis.list && apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates git g++ make libssl-dev zlib1g-dev liblmdb-dev \
     libflatbuffers-dev libsecp256k1-dev libzstd-dev && \
     rm -rf /var/lib/apt/lists/*
@@ -17,7 +19,9 @@ FROM cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff29
 
 LABEL org.opencontainers.image.source="https://github.com/marcusquinn/cloudron-nostr-relay-app"
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# The base image ships a packages.redis.io apt source whose signing key is not
+# installed (NO_PUBKEY 1DAFBC586C45B649); this app does not use Redis packages.
+RUN rm -f /etc/apt/sources.list.d/redis.list && apt-get update && apt-get install -y --no-install-recommends \
     liblmdb0 libsecp256k1-6 libzstd1 python3 && \
     rm -rf /var/lib/apt/lists/*
 
