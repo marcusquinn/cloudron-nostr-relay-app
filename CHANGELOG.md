@@ -7,6 +7,10 @@ See [CHANGELOG](CHANGELOG) for package release notes.
 - Use the pinned aidevops catalog publisher while retaining package checks and
   checksum-pinned nak runtime smoke coverage. No package version change.
 
+## 0.1.6
+
+- Update strfry from `1.1.3` to `1.1.4` (`22552a9602e3d926fe9be6f4d75481c5c89c1f93`), fixing a crashing bug with deeply nested JSON in the relay ingester (#56).
+
 ## 0.1.5
 
 - Update the builder and runtime base image to SHA-pinned `cloudron/base:6.0.2`. strfry stays at 1.1.3.
