@@ -2,8 +2,8 @@
 # own libraries.
 FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b AS builder
 
-ARG STRFRY_VERSION=1.1.3
-ARG STRFRY_COMMIT=16c00df04e264f4d68db5e10a48127f015c7824b
+ARG STRFRY_VERSION=1.1.4
+ARG STRFRY_COMMIT=22552a9602e3d926fe9be6f4d75481c5c89c1f93
 # The base image ships a packages.redis.io apt source whose signing key is not
 # installed (NO_PUBKEY 1DAFBC586C45B649); this build does not use Redis packages.
 RUN rm -f /etc/apt/sources.list.d/redis.list && apt-get update && apt-get install -y --no-install-recommends \
